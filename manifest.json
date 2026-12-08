@@ -1,0 +1,70 @@
+{
+ "ads": {
+  "tall": [
+   {
+    "file": "01_1a.jpg",
+    "link": ""
+   },
+   {
+    "file": "03_ANK_A.jpg",
+    "link": ""
+   },
+   {
+    "file": "04_ANK_A.jpg",
+    "link": ""
+   }
+  ],
+  "wide": [
+   {
+    "file": "02_3a.jpg",
+    "link": ""
+   },
+   {
+    "file": "05_ANK_B.jpg",
+    "link": ""
+   },
+   {
+    "file": "06_ANK_B.jpg",
+    "link": ""
+   }
+  ]
+ },
+ "contact": {
+  "email": "",
+  "whatsapp": ""
+ },
+ "format": 1,
+ "plans": [
+  {
+   "best": false,
+   "businesses": 1,
+   "name": "Basic",
+   "prices": [
+    2499,
+    5999,
+    8999
+   ]
+  },
+  {
+   "best": false,
+   "businesses": 3,
+   "name": "Professional",
+   "prices": [
+    3999,
+    9499,
+    13999
+   ]
+  },
+  {
+   "best": false,
+   "businesses": 5,
+   "name": "Business",
+   "prices": [
+    5499,
+    12999,
+    18999
+   ]
+  }
+ ],
+ "published": "2026-12-08T20:50:52"
+}
