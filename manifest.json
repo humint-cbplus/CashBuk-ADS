@@ -2,34 +2,24 @@
  "ads": {
   "tall": [
    {
-    "file": "01_1a.jpg",
-    "link": ""
+    "file": "01_ANK_A.jpg",
+    "from": "2026-12-22",
+    "link": "",
+    "until": "2027-02-28"
    },
    {
-    "file": "03_ANK_A.jpg",
-    "link": ""
-   },
-   {
-    "file": "04_ANK_A.jpg",
-    "link": ""
-   },
-   {
-    "file": "07_2b.jpg",
-    "link": ""
+    "file": "02_ANK_A.jpg",
+    "from": "2026-12-20",
+    "link": "",
+    "until": "2026-12-31"
    }
   ],
   "wide": [
    {
-    "file": "02_3a.jpg",
-    "link": ""
-   },
-   {
-    "file": "05_ANK_B.jpg",
-    "link": ""
-   },
-   {
-    "file": "06_ANK_B.jpg",
-    "link": ""
+    "file": "03_ANK_B.jpg",
+    "from": "2026-12-20",
+    "link": "",
+    "until": "2027-01-14"
    }
   ]
  },
@@ -50,7 +40,7 @@
    ]
   },
   {
-   "best": false,
+   "best": true,
    "businesses": 3,
    "name": "Professional",
    "prices": [
@@ -70,5 +60,5 @@
    ]
   }
  ],
- "published": "2026-12-08T20:55:19"
+ "published": "2026-12-20T17:52:12"
 }
